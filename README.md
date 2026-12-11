@@ -4,7 +4,7 @@ A simple Python game where the computer picks a random number between 1 and 100,
 
 ## How to play
 1. Run the script: `game.py`
-2. Enter a number between 0 and 100.
+2. Enter a number between 1 and 100.
 3. The game will tell you if your guess is higher or lower.
 4. Try to guess the number in as few attempts as possible.
 

@@ -9,9 +9,9 @@ while True:
     try:
         guess = int(input("Enter a number from 0 to 100: "))
         
-        if guess > 100 or guess > 0:
+        if guess < 1 or guess > 100:
             print("Please enter a number between 1 and 100!")
-            continue         
+            continue  
 
         attempts += 1       
         
